@@ -22,10 +22,10 @@
   },
   "gg3D_stars": {
     "cran": false,
-    "stargazers_count": 102,
+    "stargazers_count": 101,
     "open_issues_count": 9,
     "forks_count": 11,
-    "watchers_count": 102
+    "watchers_count": 101
   },
   "ggQC_stars": {
     "cran": false,
@@ -36,10 +36,10 @@
   },
   "ggdist_stars": {
     "cran": true,
-    "stargazers_count": 884,
+    "stargazers_count": 885,
     "open_issues_count": 80,
     "forks_count": 34,
-    "watchers_count": 884
+    "watchers_count": 885
   },
   "ggedit_stars": {
     "cran": false,
@@ -144,10 +144,10 @@
   },
   "ggpmisc_stars": {
     "cran": true,
-    "stargazers_count": 120,
+    "stargazers_count": 121,
     "open_issues_count": 17,
     "forks_count": 9,
-    "watchers_count": 120
+    "watchers_count": 121
   },
   "geomnet_stars": {
     "cran": false,
@@ -166,8 +166,8 @@
   "ggfortify_stars": {
     "cran": true,
     "stargazers_count": 541,
-    "open_issues_count": 16,
-    "forks_count": 67,
+    "open_issues_count": 17,
+    "forks_count": 68,
     "watchers_count": 541
   },
   "autoplotly_stars": {
@@ -334,7 +334,7 @@
   "GGally_stars": {
     "cran": true,
     "stargazers_count": 618,
-    "open_issues_count": 72,
+    "open_issues_count": 74,
     "forks_count": 131,
     "watchers_count": 618
   },
@@ -354,10 +354,10 @@
   },
   "ggridges_stars": {
     "cran": true,
-    "stargazers_count": 426,
+    "stargazers_count": 427,
     "open_issues_count": 47,
     "forks_count": 35,
-    "watchers_count": 426
+    "watchers_count": 427
   },
   "lemon_stars": {
     "cran": true,
@@ -453,8 +453,8 @@
   "esquisse_stars": {
     "cran": true,
     "stargazers_count": 1868,
-    "open_issues_count": 55,
-    "forks_count": 241,
+    "open_issues_count": 56,
+    "forks_count": 242,
     "watchers_count": 1868
   },
   "ggdark_stars": {
@@ -558,7 +558,7 @@
   "ggh4x_stars": {
     "cran": true,
     "stargazers_count": 684,
-    "open_issues_count": 19,
+    "open_issues_count": 21,
     "forks_count": 39,
     "watchers_count": 684
   },
@@ -599,10 +599,10 @@
   },
   "ggseg_stars": {
     "cran": true,
-    "stargazers_count": 278,
+    "stargazers_count": 279,
     "open_issues_count": 1,
     "forks_count": 37,
-    "watchers_count": 278
+    "watchers_count": 279
   },
   "mdthemes_stars": {
     "cran": false,
@@ -642,7 +642,7 @@
   "ggpattern_stars": {
     "cran": true,
     "stargazers_count": 397,
-    "open_issues_count": 10,
+    "open_issues_count": 11,
     "forks_count": 19,
     "watchers_count": 397
   },
@@ -683,10 +683,10 @@
   },
   "ComplexUpset_stars": {
     "cran": true,
-    "stargazers_count": 572,
+    "stargazers_count": 573,
     "open_issues_count": 77,
     "forks_count": 40,
-    "watchers_count": 572
+    "watchers_count": 573
   },
   "ggchromatic_stars": {
     "cran": false,
@@ -705,8 +705,8 @@
   "see_stars": {
     "cran": true,
     "stargazers_count": 958,
-    "open_issues_count": 24,
-    "forks_count": 50,
+    "open_issues_count": 28,
+    "forks_count": 49,
     "watchers_count": 958
   },
   "directlabels_stars": {
@@ -740,8 +740,8 @@
   "geomtextpath_stars": {
     "cran": true,
     "stargazers_count": 653,
-    "open_issues_count": 17,
-    "forks_count": 26,
+    "open_issues_count": 19,
+    "forks_count": 27,
     "watchers_count": 653
   },
   "ggdensity_stars": {
@@ -880,8 +880,8 @@
   "ggblend_stars": {
     "cran": true,
     "stargazers_count": 208,
-    "open_issues_count": 4,
-    "forks_count": 3,
+    "open_issues_count": 5,
+    "forks_count": 4,
     "watchers_count": 208
   },
   "ggflowchart_stars": {
@@ -893,10 +893,10 @@
   },
   "ggrain_stars": {
     "cran": true,
-    "stargazers_count": 99,
+    "stargazers_count": 100,
     "open_issues_count": 1,
     "forks_count": 5,
-    "watchers_count": 99
+    "watchers_count": 100
   },
   "ggoutlierscatterplot_stars": {
     "cran": false,
@@ -964,7 +964,7 @@
   "geofacet_stars": {
     "cran": true,
     "stargazers_count": 355,
-    "open_issues_count": 122,
+    "open_issues_count": 124,
     "forks_count": 48,
     "watchers_count": 355
   },
